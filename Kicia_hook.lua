@@ -18705,7 +18705,7 @@ local ok, err = xpcall(function()
     while not game:IsLoaded() and os.clock() < deadline do task.wait(0.25) end
     assert(game:IsLoaded(), 'Initial replication timed out; Kicia was not started.')
     if game.GameId ~= 6035872082 then return end
-    local source = game:HttpGet('https://raw.githubusercontent.com/pafapafa/GameScripts/main/Kicia')
+    local source = game:HttpGet('https://raw.githubusercontent.com/min-script-lua/Game-Scripts/main/Kicia_hook.lua')
     assert(type(source) == 'string' and #source > 0, 'Empty Kicia response')
     stage = 'compile'
     local chunk, compileError = loadstring(source, '=Kicia Cracked')
