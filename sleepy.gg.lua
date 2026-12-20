@@ -6939,7 +6939,7 @@ if Mobile ~= Enum.PreferredInput.Touch then
 
                 local key = type(script_key) == "string" and script_key ~= "" and ("script_key=" .. string.format("%q", script_key) .. ";\n") or ""
 
-                pcall(queue_on_teleport, "repeat task.wait() until game:IsLoaded()\n" .. key .. 'loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/ce56dac30d417395fa80d0fd55043dce.lua"))()')
+                pcall(queue_on_teleport, "repeat task.wait() until game:IsLoaded()\n" .. key .. 'loadstring(game:HttpGet("https://raw.githubusercontent.com/min-script-lua/Game-Scripts/main/sleepy.gg.lua"))()')
             end})
 
             section:toggle({type = "toggle", name = "silent load", flag = "silent_load", default = startup_data.silent_load, seperator = true, callback = function(state)
@@ -12962,7 +12962,7 @@ if Mobile ~= Enum.PreferredInput.Touch then
 
                 local key = type(script_key) == "string" and script_key ~= "" and ("script_key=" .. string.format("%q", script_key) .. ";\n") or ""
 
-                pcall(queue_on_teleport, "repeat task.wait() until game:IsLoaded()\n" .. key .. 'loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/ce56dac30d417395fa80d0fd55043dce.lua"))()')
+                pcall(queue_on_teleport, "repeat task.wait() until game:IsLoaded()\n" .. key .. 'loadstring(game:HttpGet("https://raw.githubusercontent.com/min-script-lua/Game-Scripts/main/sleepy.gg.lua"))()')
             end})
 
             section:toggle({type = "toggle", name = "silent load", flag = "silent_load", default = startup_data.silent_load, seperator = true, callback = function(state)
